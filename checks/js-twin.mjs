@@ -29,7 +29,7 @@ function fail2(msg) {
   console.error(msg);
   process.exit(2);
 }
-if (!existsSync(page)) fail2(`Twin page not found: ${page}\nCheck out ThreeJSPrismSplit next to PythonProjects (sudarshan_repos/ThreeJS/).`);
+if (!existsSync(page)) fail2(`Twin page not found: ${page}\nCheck out ThreeJSPrismSplit at ../../ThreeJS/ThreeJSPrismSplit, relative to this repository.`);
 if (!existsSync(vendor)) fail2(`three.js r170 not found: ${vendor}\nFetch it as ThreeJSPrismSplit/AGENTS.md says (checks/vendor/ is gitignored there).`);
 const THREE = await import(vendor);
 const html = readFileSync(page, 'utf8');
